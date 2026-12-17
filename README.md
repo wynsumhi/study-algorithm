@@ -46,6 +46,7 @@ SWEA · BOJ · LeetCode 문제 풀이와 알고리즘 연습 코드를 모아둔
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Medium/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Medium/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -95,6 +96,7 @@ SWEA · BOJ · LeetCode 문제 풀이와 알고리즘 연습 코드를 모아둔
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Medium/0238-product-of-array-except-self/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/wynsumhi/study-algorithm/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
