@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 19.1 MB (Beats 53.71%), 시간: 0 ms (Beats 100.00%), 언어: Python
+메모리: 19.2 MB (Beats 53.71%), 시간: 0 ms (Beats 100.00%), 언어: Python
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Prefix Sum
 
 ### 제출 일자
 
-2026년 12월 17일 17:51:19
+2026년 12월 17일 17:54:36
 
 > 출처: LeetCode, https://leetcode.com/
